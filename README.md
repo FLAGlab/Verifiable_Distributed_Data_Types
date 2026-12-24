@@ -1,8 +1,7 @@
 # Formally Verifiable Distributed Data Types
 
 Athena development for the paper *Formally Verifiable Distributed Data Types for Reasoning
-about Fault Tolerant Services* (Mateo Sanabria, Nicolás Cardozo, Stacy Patterson, Carlos
-Varela).
+about Fault Tolerant Services*.
 
 The development defines distributed data types whose fields live at locations that may fail,
 and proves their fault tolerance properties: replicated functions and their composition,
